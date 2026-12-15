@@ -1,0 +1,18 @@
+<aside class="og-planetary-hour" aria-label="Chaldean Planetary Hour">
+  <header class="og-planetary-header">
+    <h4>{{ hour.planetary_hour }}</h4>
+    <span class="og-planetary-day">Day Ruler: {{ hour.day_ruler }} ({{ hour.utc_weekday }})</span>
+  </header>
+  <p class="og-planetary-focus">{{ hour.focus }}</p>
+  <dl class="og-planetary-meta">
+    <dt>Hour Slot</dt>
+    <dd>{{ hour.hour_number }} of 24</dd>
+    <dt>UTC Reference</dt>
+    <dd>{{ hour.at_utc }}</dd>
+    <dt>Element</dt>
+    <dd>{{ hour.element }}</dd>
+    <dt>Candle Motif</dt>
+    <dd>{{ hour.candle }}</dd>
+  </dl>
+  <p class="og-planetary-basis">{{ basis }}</p>
+</aside>

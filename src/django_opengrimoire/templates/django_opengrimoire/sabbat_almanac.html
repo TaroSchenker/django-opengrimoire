@@ -1,0 +1,16 @@
+<section class="og-sabbat-almanac" aria-label="Wheel of the Year — {{ scope }}">
+  <header class="og-almanac-header">
+    <h3>Wheel of the Year — {{ scope }}</h3>
+    <p class="og-almanac-note">Seasonal folklore reference dates ({{ scope }}; not location-specific astronomical timing).</p>
+  </header>
+  <ol class="og-sabbat-list">
+    {% for sabbat in sabbats %}
+    <li class="og-sabbat-item" data-sabbat="{{ sabbat.key }}">
+      <strong>{{ sabbat.name }}</strong>
+      <span class="og-sabbat-date">{{ sabbat.dateLabel }}</span>
+      <span class="og-sabbat-season">{{ sabbat.season }}</span>
+      <p class="og-sabbat-focus">{{ sabbat.focus }}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>

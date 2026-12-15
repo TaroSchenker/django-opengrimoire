@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-opengrimoire"
+version = "1.0.0"
+description = "Reusable Django 4.2/5.x/6.x app providing offline geometric sigil SVG template tags, the Northern Hemisphere 2027 Wheel of the Year almanac, fixed-06:00 UTC Chaldean planetary hours, and a 36-entry folklore correspondence ledger."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Known by One, LLC", email = "contact@opengrimoire.com" }]
+keywords = [
+    "django",
+    "template-tags",
+    "svg",
+    "sigil",
+    "folklore",
+    "almanac",
+    "wheel-of-the-year",
+    "planetary-hours",
+    "correspondences",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django :: 5.1",
+    "Framework :: Django :: 5.2",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+]
+dependencies = ["Django>=4.2"]
+
+[project.urls]
+Homepage = "https://opengrimoire.com/"
+Documentation = "https://opengrimoire.com/sigil-generator"
+Repository = "https://github.com/TaroSchenker/django-opengrimoire"
+Issues = "https://github.com/TaroSchenker/django-opengrimoire/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+django_opengrimoire = [
+    "data/*.json",
+    "templates/django_opengrimoire/*.html",
+]

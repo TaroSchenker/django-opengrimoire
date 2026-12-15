@@ -1,0 +1,1043 @@
+{
+  "meta": {
+    "brand": "Open Grimoire",
+    "domain": "opengrimoire.com",
+    "operator": "Known by One, LLC",
+    "almanacScope": "Northern Hemisphere 2027",
+    "planetaryHourBasis": "Fixed 06:00 UTC starting point (not a local sunrise calculator)",
+    "framing": "Folklore, symbolic design, creative craft, and personal reflection only."
+  },
+  "dayStartIndexSunToSat": [
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    0
+  ],
+  "chaldeanPlanets": [
+    {
+      "planet": "Saturn",
+      "focus": "Warding, boundaries, release & structure",
+      "craftNote": "Threshold symbolism, boundary notes, disciplined planning.",
+      "element": "Earth",
+      "candle": "Black or dark indigo"
+    },
+    {
+      "planet": "Jupiter",
+      "focus": "Abundance, expansion & creative opportunity",
+      "craftNote": "Prosperity tables, study plans, generous reflection.",
+      "element": "Fire & Air",
+      "candle": "Deep plum or green"
+    },
+    {
+      "planet": "Mars",
+      "focus": "Courage, protection & breaking hesitation",
+      "craftNote": "Active boundary design, decisive project starts.",
+      "element": "Fire",
+      "candle": "Red or black"
+    },
+    {
+      "planet": "Sun",
+      "focus": "Clarity, vitality, confidence & illumination",
+      "craftNote": "Bay leaf notes, solar glyphs, creative momentum.",
+      "element": "Fire",
+      "candle": "Gold, yellow, or raw beeswax"
+    },
+    {
+      "planet": "Venus",
+      "focus": "Hearth harmony, beauty & compassion",
+      "craftNote": "Self-kindness notes, home peace, seasonal decor.",
+      "element": "Earth & Water",
+      "candle": "Pink or emerald green"
+    },
+    {
+      "planet": "Mercury",
+      "focus": "Divination, study, writing & sigil craft",
+      "craftNote": "Grimoire writing, sigil drawing, clear speech.",
+      "element": "Air",
+      "candle": "Yellow or white"
+    },
+    {
+      "planet": "Moon",
+      "focus": "Dreams, intuition & quiet reflection",
+      "craftNote": "Dream journals, lunar phase logs, calm evening routines.",
+      "element": "Water",
+      "candle": "Silver, white, or pale blue"
+    }
+  ],
+  "lunarPhases": [
+    {
+      "id": "new",
+      "name": "New Moon",
+      "guidance": "Seed a single concise intention, draft fresh sigils, and begin quiet rhythms."
+    },
+    {
+      "id": "waxing-crescent",
+      "name": "Waxing Crescent",
+      "guidance": "Take the first tangible step and set out simple daily desk anchors."
+    },
+    {
+      "id": "first-quarter",
+      "name": "First Quarter",
+      "guidance": "Make decisive adjustments, clarify boundaries, and clear early friction."
+    },
+    {
+      "id": "waxing-gibbous",
+      "name": "Waxing Gibbous",
+      "guidance": "Refine active craft, sharpen focus, and prepare notes for Full Moon reflection."
+    },
+    {
+      "id": "full",
+      "name": "Full Moon",
+      "guidance": "Illuminate what matured, review your journal pages, and reflect."
+    },
+    {
+      "id": "waning-gibbous",
+      "name": "Waning Gibbous",
+      "guidance": "Harvest lessons, record what actually worked, and note gratitude."
+    },
+    {
+      "id": "last-quarter",
+      "name": "Last Quarter",
+      "guidance": "Release lingering clutter, refresh your workspace, and close finished tasks."
+    },
+    {
+      "id": "waning-crescent",
+      "name": "Waning Crescent",
+      "guidance": "Protect dark-moon rest, pause heavy projects, and record waking dreams."
+    }
+  ],
+  "wheelOf2027": [
+    {
+      "key": "imbolc",
+      "name": "Imbolc",
+      "isoDate": "2027-02-01",
+      "dateLabel": "Feb 1-2, 2027",
+      "season": "First Thaw",
+      "focus": "Hearth cleaning, quiet vows, lighting white candles for returning daylight.",
+      "ritualPrompt": "Clear one cluttered surface and write a single seed intention for spring.",
+      "correspondences": [
+        "White Candle",
+        "Rosemary",
+        "Bay Laurel Leaf"
+      ]
+    },
+    {
+      "key": "ostara",
+      "name": "Ostara",
+      "isoDate": "2027-03-20",
+      "dateLabel": "Mar 20, 2027",
+      "season": "Spring Equinox",
+      "focus": "Balance of light and dark, potting herbs, fresh seasonal momentum.",
+      "ritualPrompt": "Pot rosemary or sweet basil on your sill and name one habit you are growing.",
+      "correspondences": [
+        "Green Candle",
+        "Sweet Basil",
+        "Clear Quartz"
+      ]
+    },
+    {
+      "key": "beltane",
+      "name": "Beltane",
+      "isoDate": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "season": "High Spring",
+      "focus": "Vitality, creative craft, woven ribbon and floral symbolism.",
+      "ritualPrompt": "Braid three colored threads while naming joy, protection, and steadiness.",
+      "correspondences": [
+        "Dried Rose Petals",
+        "Rose & Pink Candle",
+        "Cinnamon Bark"
+      ]
+    },
+    {
+      "key": "litha",
+      "name": "Litha",
+      "isoDate": "2027-06-21",
+      "dateLabel": "Jun 21, 2027",
+      "season": "Summer Solstice",
+      "focus": "Peak daylight, air-drying summer herbs, sun-themed talisman design.",
+      "ritualPrompt": "Dry summer herbs in shade and sketch a solar glyph in morning light.",
+      "correspondences": [
+        "Beeswax & Yellow Candle",
+        "Chamomile Blossom",
+        "Clear Quartz"
+      ]
+    },
+    {
+      "key": "lughnasadh",
+      "name": "Lughnasadh",
+      "isoDate": "2027-08-01",
+      "dateLabel": "Aug 1, 2027",
+      "season": "First Harvest",
+      "focus": "Gratitude, seasonal kitchen craft, taking stock of creative work.",
+      "ritualPrompt": "Record three projects that bore fruit since spring on a fresh journal page.",
+      "correspondences": [
+        "Cinnamon Bark",
+        "Bay Laurel Leaf",
+        "Burnt Orange Candle"
+      ]
+    },
+    {
+      "key": "mabon",
+      "name": "Mabon",
+      "isoDate": "2027-09-23",
+      "dateLabel": "Sep 23, 2027",
+      "season": "Autumn Equinox",
+      "focus": "Second harvest, equilibrium, preparing home altar displays for darker months.",
+      "ritualPrompt": "Refresh your desk salt bowl and list three things to preserve for winter.",
+      "correspondences": [
+        "Whole Clove",
+        "Garden Sage",
+        "Coarse Sea Salt"
+      ]
+    },
+    {
+      "key": "samhain",
+      "name": "Samhain",
+      "isoDate": "2027-10-31",
+      "dateLabel": "Oct 31, 2027",
+      "season": "Witch's New Year",
+      "focus": "Ancestral remembrance, reflective divination, closing the old seasonal cycle.",
+      "ritualPrompt": "Light one white candle at dusk in remembrance and write down one weight to release.",
+      "correspondences": [
+        "Black Candle",
+        "Mugwort",
+        "Black Obsidian"
+      ]
+    },
+    {
+      "key": "yule",
+      "name": "Yule",
+      "isoDate": "2027-12-21",
+      "dateLabel": "Dec 21, 2027",
+      "season": "Winter Solstice",
+      "focus": "Longest night, hearth rest, evergreens, welcoming returning daylight.",
+      "ritualPrompt": "Inscribe one concise hope for the turning year on a bay leaf or folded slip.",
+      "correspondences": [
+        "Cedar Leaf",
+        "Whole Clove",
+        "White Candle"
+      ]
+    }
+  ],
+  "correspondences": [
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "category": "Herb",
+      "identity": "Salvia rosmarinus (dried sprig or leaf)",
+      "intentions": [
+        "Protection",
+        "Clarity",
+        "Hearth & Love"
+      ],
+      "element": "Fire",
+      "planet": "Sun",
+      "moonPhase": "Any",
+      "swatch": "#4F6B50",
+      "use": "Traditional folklore symbol for threshold warding, household clarity, and focused study.",
+      "jarPairing": "Pairs symbolically with coarse sea salt and a white or black wax seal.",
+      "handlingNote": "Dry display reference only; keep ventilated and out of reach of pets.",
+      "substituteIds": [
+        "thyme",
+        "bay-leaf"
+      ],
+      "paperAlternative": "Write 'Rosemary · Threshold Ward' on a folded slip tucked into the vessel."
+    },
+    {
+      "id": "black-candle",
+      "name": "Black Candle",
+      "category": "Candle",
+      "identity": "Dyed paraffin, soy, or beeswax taper/chime",
+      "intentions": [
+        "Protection",
+        "Release"
+      ],
+      "element": "Earth",
+      "planet": "Saturn",
+      "moonPhase": "Waning",
+      "swatch": "#171416",
+      "use": "Symbolic anchor for closing lingering chapters and marking quiet personal boundaries.",
+      "jarPairing": "Classic wax seal motif for protection vessels and waning-moon reflection.",
+      "handlingNote": "Use a heat-safe brass or ceramic holder; never leave burning wax unattended.",
+      "substituteIds": [
+        "white-candle",
+        "obsidian"
+      ],
+      "paperAlternative": "Draw a solid black ink border around your written intention slip instead of using wax."
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon Bark",
+      "category": "Herb",
+      "identity": "Cinnamomum verum / C. cassia (dried quill)",
+      "intentions": [
+        "Abundance",
+        "Protection",
+        "Hearth & Love"
+      ],
+      "element": "Fire",
+      "planet": "Sun",
+      "moonPhase": "Waxing",
+      "swatch": "#8E4B28",
+      "use": "Folkloric emblem of creative momentum, hearth warmth, and first-of-the-month doorway customs.",
+      "jarPairing": "Combine with bay laurel leaf and green candle wax for an abundance altar display.",
+      "handlingNote": "External dry display only; keep aromatic spices sealed and away from sensitive skin or pets.",
+      "substituteIds": [
+        "ginger",
+        "clove"
+      ],
+      "paperAlternative": "Inscribe a single momentum intention in warm brown or brass ink."
+    },
+    {
+      "id": "bay-leaf",
+      "name": "Bay Laurel Leaf",
+      "category": "Herb",
+      "identity": "Laurus nobilis (whole dried leaf)",
+      "intentions": [
+        "Abundance",
+        "Clarity",
+        "Protection"
+      ],
+      "element": "Fire",
+      "planet": "Sun",
+      "moonPhase": "New Moon",
+      "swatch": "#6D7A4E",
+      "use": "Traditional leaf for inscribing a single concise symbolic intention for journal or altar display.",
+      "jarPairing": "Roll cleanly inside an abundance vessel alongside sweet basil and whole clove.",
+      "handlingNote": "Whole dried leaf for dry craft display; keep away from open flames without a heatproof dish.",
+      "substituteIds": [
+        "rosemary",
+        "basil"
+      ],
+      "paperAlternative": "Cut a leaf-shaped paper slip and inscribe your single concise intention on it."
+    },
+    {
+      "id": "mugwort",
+      "name": "Mugwort",
+      "category": "Herb",
+      "identity": "Artemisia vulgaris (dried aerial leaf)",
+      "intentions": [
+        "Rest & Dreams",
+        "Clarity",
+        "Protection"
+      ],
+      "element": "Earth",
+      "planet": "Moon",
+      "moonPhase": "Full Moon",
+      "swatch": "#65756B",
+      "use": "Traditional European folklore botanical associated with dream journals, travel wards, and quiet reflection.",
+      "jarPairing": "Tuck into a sealed linen sachet with lavender buds and amethyst.",
+      "handlingNote": "Strictly for dry sachet or altar display only; keep sealed and out of reach of children and pets.",
+      "substituteIds": [
+        "lavender",
+        "chamomile"
+      ],
+      "paperAlternative": "Keep a blank dream-symbol index card beside your notebook instead of loose dried leaf."
+    },
+    {
+      "id": "green-candle",
+      "name": "Green Candle",
+      "category": "Candle",
+      "identity": "Green wax taper, chime, or beeswax pillar",
+      "intentions": [
+        "Abundance",
+        "Hearth & Love"
+      ],
+      "element": "Earth",
+      "planet": "Venus",
+      "moonPhase": "Waxing",
+      "swatch": "#2D5A3D",
+      "use": "Symbolic color for steady material craft, creative growth, and rooted seasonal planning.",
+      "jarPairing": "Pair with cinnamon bark, sweet basil, and clear quartz on a waxing-moon table.",
+      "handlingNote": "Trim wick to 6mm before lighting and set on a heatproof saucer.",
+      "substituteIds": [
+        "white-candle",
+        "orange-candle"
+      ],
+      "paperAlternative": "Tie the vessel or folded paper note with a length of green cotton thread."
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "category": "Herb",
+      "identity": "Lavandula angustifolia (dried flower buds)",
+      "intentions": [
+        "Rest & Dreams",
+        "Hearth & Love",
+        "Release"
+      ],
+      "element": "Air",
+      "planet": "Mercury",
+      "moonPhase": "Waning",
+      "swatch": "#7C6A99",
+      "use": "Classic folkloric emblem for quiet evenings, domestic calm, and reflective journaling.",
+      "jarPairing": "Layer dried buds with chamomile blossoms and coarse sea salt under ivory wax.",
+      "handlingNote": "Store dry in sealed glass; keep concentrated buds and oils away from cats and dogs.",
+      "substituteIds": [
+        "chamomile",
+        "lemon-balm"
+      ],
+      "paperAlternative": "Write three quiet closing words on a folded card tucked inside your bedside grimoire."
+    },
+    {
+      "id": "white-candle",
+      "name": "White Candle",
+      "category": "Candle",
+      "identity": "Unscented white or pale ivory wax taper",
+      "intentions": [
+        "Clarity",
+        "Protection",
+        "Release"
+      ],
+      "element": "All",
+      "planet": "Moon",
+      "moonPhase": "Any",
+      "swatch": "#EAE6DC",
+      "use": "Universal symbolic substitute for any candle color; marks clarity, honest inquiry, and fresh starts.",
+      "jarPairing": "Clean all-purpose seal motif for New Moon intention sheets.",
+      "handlingNote": "Always extinguish safely when leaving the room; use a stable non-flammable holder.",
+      "substituteIds": [
+        "yellow-candle",
+        "silver-candle"
+      ],
+      "paperAlternative": "Use an unlit white taper as a visual anchor or place a clean blank card beneath your vessel."
+    },
+    {
+      "id": "black-salt",
+      "name": "Black Salt",
+      "category": "Mineral",
+      "identity": "Coarse sea salt blended with cooled hearth charcoal",
+      "intentions": [
+        "Protection",
+        "Release"
+      ],
+      "element": "Earth",
+      "planet": "Saturn",
+      "moonPhase": "Waning",
+      "swatch": "#2B282A",
+      "use": "Traditional folk-craft mineral blend used to mark symbolic boundaries in sealed vessels.",
+      "jarPairing": "Foundation layer of a classic boundary bottle or threshold jar.",
+      "handlingNote": "External craft display only; keep off living soil and plants, and out of reach of pets.",
+      "substituteIds": [
+        "sea-salt",
+        "black-tourmaline"
+      ],
+      "paperAlternative": "Draw a clean boundary border in graphite along the bottom of your printed sheet."
+    },
+    {
+      "id": "clove",
+      "name": "Whole Clove",
+      "category": "Herb",
+      "identity": "Syzygium aromaticum (dried whole flower bud)",
+      "intentions": [
+        "Protection",
+        "Abundance"
+      ],
+      "element": "Fire",
+      "planet": "Jupiter",
+      "moonPhase": "Waxing",
+      "swatch": "#593524",
+      "use": "Folkloric spice associated with firm boundaries, autumn hearth craft, and steady focus.",
+      "jarPairing": "Add three whole dried buds to a boundary or seasonal prosperity vessel.",
+      "handlingNote": "Keep whole dried buds dry in sealed vessels and away from pets.",
+      "substituteIds": [
+        "cinnamon",
+        "rosemary"
+      ],
+      "paperAlternative": "Mark three small boundary crossbars on your written reflection sheet."
+    },
+    {
+      "id": "pink-candle",
+      "name": "Rose & Pink Candle",
+      "category": "Candle",
+      "identity": "Blush or rose-tinted wax taper/chime",
+      "intentions": [
+        "Hearth & Love",
+        "Rest & Dreams"
+      ],
+      "element": "Water",
+      "planet": "Venus",
+      "moonPhase": "Waxing",
+      "swatch": "#C2848E",
+      "use": "Symbolic color for self-compassion, friendship, gentle hearth harmony, and reconciliation.",
+      "jarPairing": "Pair with dried rose petals, chamomile blossoms, and rose quartz.",
+      "handlingNote": "Place on a fireproof plate well clear of dried petals or paper notes.",
+      "substituteIds": [
+        "white-candle",
+        "rose-quartz"
+      ],
+      "paperAlternative": "Fold a short note of kindness to yourself and press it under a smooth stone."
+    },
+    {
+      "id": "clear-quartz",
+      "name": "Clear Quartz",
+      "category": "Mineral",
+      "identity": "Silicon dioxide (SiO2 · Mohs 7)",
+      "intentions": [
+        "Clarity",
+        "Protection",
+        "Abundance"
+      ],
+      "element": "All",
+      "planet": "Sun & Moon",
+      "moonPhase": "Full Moon",
+      "swatch": "#DCE4E3",
+      "use": "Symbolic stone of focus kept beside a written sigil, sketchbook, or seasonal journal.",
+      "jarPairing": "Rest a small crystal point directly beside a sealed craft vessel.",
+      "handlingNote": "Durable mineral (Mohs 7); avoid leaving polished spheres in direct sunlight where lensing can scorch surfaces.",
+      "substituteIds": [
+        "amethyst",
+        "white-candle"
+      ],
+      "paperAlternative": "Draw a six-sided crystal hexagon at the top of your Book of Shadows page."
+    },
+    {
+      "id": "basil",
+      "name": "Sweet Basil",
+      "category": "Herb",
+      "identity": "Ocimum basilicum (dried leaf)",
+      "intentions": [
+        "Abundance",
+        "Hearth & Love",
+        "Protection"
+      ],
+      "element": "Fire",
+      "planet": "Mars",
+      "moonPhase": "Waxing",
+      "swatch": "#3E6B42",
+      "use": "Classic folklore herb for welcoming guests, steady household abundance, and domestic harmony.",
+      "jarPairing": "Layer thoroughly dried basil with bay laurel leaf and green wax.",
+      "handlingNote": "Use thoroughly dried leaves inside sealed craft jars to prevent moisture.",
+      "substituteIds": [
+        "mint",
+        "bay-leaf"
+      ],
+      "paperAlternative": "Keep a written abundance tally slip folded inside your desk notebook."
+    },
+    {
+      "id": "chamomile",
+      "name": "Chamomile Blossom",
+      "category": "Herb",
+      "identity": "Matricaria chamomilla (dried flower head)",
+      "intentions": [
+        "Rest & Dreams",
+        "Abundance",
+        "Hearth & Love"
+      ],
+      "element": "Water",
+      "planet": "Sun",
+      "moonPhase": "Full Moon",
+      "swatch": "#D4B34F",
+      "use": "Traditional folklore blossom linked to quiet evenings, gentle hearth spaces, and steady good fortune.",
+      "jarPairing": "Pack dried blossoms into a dry linen sleep sachet with lavender buds.",
+      "handlingNote": "Dry craft display only; note ragweed-family sensitivity and keep sealed away from pets.",
+      "substituteIds": [
+        "lemon-balm",
+        "lavender"
+      ],
+      "paperAlternative": "Write one evening release line on a small bedside card before closing your notebook."
+    },
+    {
+      "id": "yarrow",
+      "name": "Yarrow",
+      "category": "Herb",
+      "identity": "Achillea millefolium (dried flower & leaf)",
+      "intentions": [
+        "Protection",
+        "Clarity",
+        "Release"
+      ],
+      "element": "Water",
+      "planet": "Venus",
+      "moonPhase": "Waning",
+      "swatch": "#C9C5B1",
+      "use": "Historic divination and folk-craft botanical symbolizing clear personal boundaries and courage.",
+      "jarPairing": "Bundle dry stems with rosemary and black tourmaline for a boundary display.",
+      "handlingNote": "Dry sachet or altar display only; store securely sealed away from cats and dogs.",
+      "substituteIds": [
+        "rosemary",
+        "thyme"
+      ],
+      "paperAlternative": "Write a clear boundary sentence on folded paper tucked in your folio."
+    },
+    {
+      "id": "garden-sage",
+      "name": "Garden Sage",
+      "category": "Herb",
+      "identity": "Salvia officinalis (dried garden leaf)",
+      "intentions": [
+        "Clarity",
+        "Protection",
+        "Release"
+      ],
+      "element": "Air",
+      "planet": "Jupiter",
+      "moonPhase": "Waning",
+      "swatch": "#7C8C74",
+      "use": "Accessible everyday garden herb in European folklore for clearing stagnant creative space and thoughtful counsel.",
+      "jarPairing": "Pair dried garden sage leaves with coarse sea salt and a white taper.",
+      "handlingNote": "Dry leaf reference; keep rooms ventilated if simmering aromatic botanicals.",
+      "substituteIds": [
+        "rosemary",
+        "cedar"
+      ],
+      "paperAlternative": "Open a window for three minutes and ring a small brass bell in each corner."
+    },
+    {
+      "id": "star-anise",
+      "name": "Star Anise",
+      "category": "Herb",
+      "identity": "Illicium verum (dried whole star pod)",
+      "intentions": [
+        "Clarity",
+        "Protection",
+        "Rest & Dreams"
+      ],
+      "element": "Air",
+      "planet": "Jupiter",
+      "moonPhase": "Full Moon",
+      "swatch": "#633622",
+      "use": "Eight-pointed botanical star symbolizing clear divination, quiet sleep, and travel warding.",
+      "jarPairing": "Place one whole star pod atop a clarity vessel before sealing.",
+      "handlingNote": "Keep strictly for dry craft display and out of reach of children and pets.",
+      "substituteIds": [
+        "bay-leaf",
+        "clove"
+      ],
+      "paperAlternative": "Draw an eight-pointed geometric star in the corner of your journal page."
+    },
+    {
+      "id": "thyme",
+      "name": "Thyme",
+      "category": "Herb",
+      "identity": "Thymus vulgaris (dried sprig)",
+      "intentions": [
+        "Protection",
+        "Rest & Dreams",
+        "Hearth & Love"
+      ],
+      "element": "Water",
+      "planet": "Venus",
+      "moonPhase": "Any",
+      "swatch": "#59684F",
+      "use": "Traditional folklore herb associated with courage, quiet rest, and resilient daily routines.",
+      "jarPairing": "Pair dried thyme sprigs with lavender and coarse sea salt in a sealed vessel.",
+      "handlingNote": "Ensure sprigs are completely dry before sealing inside glass craft jars.",
+      "substituteIds": [
+        "rosemary",
+        "chamomile"
+      ],
+      "paperAlternative": "Write one steady courage reminder on an index card kept in your notebook."
+    },
+    {
+      "id": "purple-candle",
+      "name": "Deep Plum & Purple Candle",
+      "category": "Candle",
+      "identity": "Plum or violet wax taper/chime",
+      "intentions": [
+        "Clarity",
+        "Rest & Dreams"
+      ],
+      "element": "Air",
+      "planet": "Jupiter",
+      "moonPhase": "Full Moon",
+      "swatch": "#522A4E",
+      "use": "Symbolic color for reflective study, divination sessions, and deliberate decision-making.",
+      "jarPairing": "Pair with dried mugwort, star anise, and amethyst on a Full Moon table.",
+      "handlingNote": "Keep on a sturdy holder away from paper pages, curtains, and cloth.",
+      "substituteIds": [
+        "white-candle",
+        "amethyst"
+      ],
+      "paperAlternative": "Mark your study notebook with a violet thread or silk ribbon bookmark."
+    },
+    {
+      "id": "yellow-candle",
+      "name": "Beeswax & Yellow Candle",
+      "category": "Candle",
+      "identity": "Raw beeswax or yellow wax taper",
+      "intentions": [
+        "Clarity",
+        "Abundance"
+      ],
+      "element": "Air",
+      "planet": "Mercury",
+      "moonPhase": "Waxing",
+      "swatch": "#D4A438",
+      "use": "Symbolic color for study, writing, mental clarity, and creative project momentum.",
+      "jarPairing": "Pair with bay laurel leaf, rosemary, and clear quartz.",
+      "handlingNote": "Keep out of drafts on a heat-safe tray; never leave unattended.",
+      "substituteIds": [
+        "white-candle",
+        "orange-candle"
+      ],
+      "paperAlternative": "Set a small brass token or sun motif atop your written outline."
+    },
+    {
+      "id": "blue-candle",
+      "name": "Indigo & Blue Candle",
+      "category": "Candle",
+      "identity": "Indigo or slate-blue wax taper",
+      "intentions": [
+        "Rest & Dreams",
+        "Clarity",
+        "Release"
+      ],
+      "element": "Water",
+      "planet": "Moon",
+      "moonPhase": "Waning",
+      "swatch": "#2B4666",
+      "use": "Symbolic color for calm dialogue, quiet evening wind-down, and honest reflection.",
+      "jarPairing": "Pair with chamomile blossoms, lavender, and coarse sea salt.",
+      "handlingNote": "Extinguish completely before retiring; never leave a candle burning overnight.",
+      "substituteIds": [
+        "white-candle",
+        "silver-candle"
+      ],
+      "paperAlternative": "Place a clear glass of cool water beside your evening journal."
+    },
+    {
+      "id": "sea-salt",
+      "name": "Coarse Sea Salt",
+      "category": "Mineral",
+      "identity": "Sodium chloride (NaCl · coarse crystals)",
+      "intentions": [
+        "Protection",
+        "Release",
+        "Clarity"
+      ],
+      "element": "Earth & Water",
+      "planet": "Moon",
+      "moonPhase": "Waning",
+      "swatch": "#D9DDD8",
+      "use": "Foundational folklore mineral for symbolic boundary marking and resetting an altar workspace.",
+      "jarPairing": "Forms the base layer of a traditional protective craft bottle.",
+      "handlingNote": "Dispose of used craft salt in household trash rather than scattering outdoors on soil or plants.",
+      "substituteIds": [
+        "black-salt",
+        "clear-quartz"
+      ],
+      "paperAlternative": "Rinse your hands in cool running water while naming one habit you are setting down."
+    },
+    {
+      "id": "black-tourmaline",
+      "name": "Black Tourmaline",
+      "category": "Mineral",
+      "identity": "Schorl tourmaline (borosilicate · Mohs 7-7.5)",
+      "intentions": [
+        "Protection",
+        "Release"
+      ],
+      "element": "Earth",
+      "planet": "Saturn",
+      "moonPhase": "Waning",
+      "swatch": "#1F1D20",
+      "use": "Dark grounding stone traditionally placed by thresholds or desks as a visual boundary anchor.",
+      "jarPairing": "Rest beside a sealed boundary jar rather than placing in water.",
+      "handlingNote": "Naturally brittle along striations; wipe gently with a dry cloth and keep dry.",
+      "substituteIds": [
+        "obsidian",
+        "black-salt"
+      ],
+      "paperAlternative": "Choose a plain dark river stone on a walk as a desk grounding weight."
+    },
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "category": "Mineral",
+      "identity": "Purple quartz (SiO2 · Mohs 7)",
+      "intentions": [
+        "Rest & Dreams",
+        "Clarity",
+        "Release"
+      ],
+      "element": "Water & Air",
+      "planet": "Jupiter",
+      "moonPhase": "Full Moon",
+      "swatch": "#6D518A",
+      "use": "Traditional mineral motif for dream journals, quiet reflection, and steady focus.",
+      "jarPairing": "Rest beside a sealed sachet of mugwort and lavender.",
+      "handlingNote": "Prolonged direct sunlight gradually fades purple pigment; wipe with a soft dry cloth.",
+      "substituteIds": [
+        "clear-quartz",
+        "selenite"
+      ],
+      "paperAlternative": "Keep a dedicated dream pen resting directly across your closed evening journal."
+    },
+    {
+      "id": "mint",
+      "name": "Peppermint & Spearmint",
+      "category": "Herb",
+      "identity": "Mentha x piperita / Mentha spicata (dried leaf)",
+      "intentions": [
+        "Abundance",
+        "Clarity",
+        "Hearth & Love"
+      ],
+      "element": "Air",
+      "planet": "Mercury",
+      "moonPhase": "Waxing",
+      "swatch": "#3D7A5A",
+      "use": "Brisk folkloric leaf associated with fresh perspective, study notes, and seasonal planning.",
+      "jarPairing": "Layer thoroughly dried mint with sweet basil and bay laurel leaf.",
+      "handlingNote": "Use thoroughly dried leaf in sealed jars; keep concentrated oils away from pets.",
+      "substituteIds": [
+        "basil",
+        "rosemary"
+      ],
+      "paperAlternative": "Open a window for fresh air while writing three concrete creative next steps."
+    },
+    {
+      "id": "rose-petals",
+      "name": "Dried Rose Petals",
+      "category": "Herb",
+      "identity": "Rosa spp. (dried petals)",
+      "intentions": [
+        "Hearth & Love",
+        "Rest & Dreams"
+      ],
+      "element": "Water",
+      "planet": "Venus",
+      "moonPhase": "Full Moon",
+      "swatch": "#A84A5C",
+      "use": "Classic symbolic petals for friendship, gentle inner dialogue, and seasonal hearth craft.",
+      "jarPairing": "Combine with chamomile blossoms, rose wax, and rose quartz.",
+      "handlingNote": "Dry decorative craft use only; keep loose petals away from open candle flames.",
+      "substituteIds": [
+        "chamomile",
+        "lavender"
+      ],
+      "paperAlternative": "Write one honest kindness to yourself on a folded slip sealed in your grimoire."
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar Leaf",
+      "category": "Herb",
+      "identity": "Cedrus / Thuja (dried needle or wood chip)",
+      "intentions": [
+        "Protection",
+        "Release",
+        "Abundance"
+      ],
+      "element": "Fire",
+      "planet": "Sun",
+      "moonPhase": "Waning",
+      "swatch": "#4A5A3E",
+      "use": "Evergreen folklore motif for winter hearth steadiness and long-term threshold warding.",
+      "jarPairing": "Pair dried cedar chips with coarse sea salt and black candle wax.",
+      "handlingNote": "External dry display only; keep cedar oils away from pets.",
+      "substituteIds": [
+        "rosemary",
+        "garden-sage"
+      ],
+      "paperAlternative": "Tuck a fallen evergreen sketch inside your seasonal Wheel of the Year folio."
+    },
+    {
+      "id": "lemon-balm",
+      "name": "Lemon Balm",
+      "category": "Herb",
+      "identity": "Melissa officinalis (dried leaf)",
+      "intentions": [
+        "Rest & Dreams",
+        "Hearth & Love",
+        "Clarity"
+      ],
+      "element": "Water",
+      "planet": "Moon",
+      "moonPhase": "Full Moon",
+      "swatch": "#7F9B58",
+      "use": "Gentle lunar-hearth botanical in European folklore linked to calm evenings and kind speech.",
+      "jarPairing": "Pair thoroughly dried leaf with chamomile blossoms and silver wax.",
+      "handlingNote": "Dry completely before sealing in glass craft jars to avoid trapped moisture.",
+      "substituteIds": [
+        "chamomile",
+        "lavender"
+      ],
+      "paperAlternative": "Write one calm closing reflection after tidying your worktable."
+    },
+    {
+      "id": "verbena",
+      "name": "Vervain / Lemon Verbena",
+      "category": "Herb",
+      "identity": "Verbena officinalis / Aloysia citrodora (dried leaf)",
+      "intentions": [
+        "Protection",
+        "Clarity",
+        "Hearth & Love"
+      ],
+      "element": "Earth",
+      "planet": "Venus",
+      "moonPhase": "New Moon",
+      "swatch": "#637C56",
+      "use": "Historic European folk-craft plant linked to notebook dedication, clear focus, and peaceful home wards.",
+      "jarPairing": "Blend dried leaf with bay laurel leaf and clear quartz on a study desk.",
+      "handlingNote": "Dry sachet or decorative display only; keep sealed and out of reach of pets.",
+      "substituteIds": [
+        "rosemary",
+        "bay-leaf"
+      ],
+      "paperAlternative": "Dedicate the opening page of your notebook with your name and the current Moon phase."
+    },
+    {
+      "id": "ginger",
+      "name": "Dried Ginger Root",
+      "category": "Herb",
+      "identity": "Zingiber officinale (dried sliced root)",
+      "intentions": [
+        "Abundance",
+        "Protection"
+      ],
+      "element": "Fire",
+      "planet": "Mars",
+      "moonPhase": "Waxing",
+      "swatch": "#B38442",
+      "use": "Warm solar-fire folklore root symbolizing decisive momentum and winter courage.",
+      "jarPairing": "Add a dried slice alongside cinnamon bark and whole clove.",
+      "handlingNote": "Use thoroughly dried root only in sealed craft vessels so moisture does not collect.",
+      "substituteIds": [
+        "cinnamon",
+        "clove"
+      ],
+      "paperAlternative": "Underline the action verb in your intention statement twice in oxblood ink."
+    },
+    {
+      "id": "red-candle",
+      "name": "Deep Red Candle",
+      "category": "Candle",
+      "identity": "Crimson or oxblood wax taper/chime",
+      "intentions": [
+        "Protection",
+        "Abundance"
+      ],
+      "element": "Fire",
+      "planet": "Mars",
+      "moonPhase": "Waxing",
+      "swatch": "#7C1E26",
+      "use": "Symbolic color for courage, firm personal boundaries, and creative vitality.",
+      "jarPairing": "Pair with rosemary, whole clove, and dried ginger root.",
+      "handlingNote": "Set on a heatproof dish away from drafts; never leave burning candles unattended.",
+      "substituteIds": [
+        "white-candle",
+        "black-candle"
+      ],
+      "paperAlternative": "Write your boundary commitment in oxblood ink on heavy card stock."
+    },
+    {
+      "id": "orange-candle",
+      "name": "Burnt Orange Candle",
+      "category": "Candle",
+      "identity": "Warm amber or orange wax taper",
+      "intentions": [
+        "Abundance",
+        "Clarity"
+      ],
+      "element": "Fire",
+      "planet": "Sun",
+      "moonPhase": "Waxing",
+      "swatch": "#C7682B",
+      "use": "Symbolic color for fresh opportunity, road-opening motifs, and starting a new creative chapter.",
+      "jarPairing": "Pair with cinnamon bark, sweet basil, and bay laurel leaf.",
+      "handlingNote": "Keep dried herbs and paper slips clear of any open flame.",
+      "substituteIds": [
+        "yellow-candle",
+        "white-candle"
+      ],
+      "paperAlternative": "Keep a dried strip of citrus peel beside your seasonal project notebook."
+    },
+    {
+      "id": "silver-candle",
+      "name": "Silver & Dove-Grey Candle",
+      "category": "Candle",
+      "identity": "Silver or pale grey wax taper",
+      "intentions": [
+        "Rest & Dreams",
+        "Clarity",
+        "Release"
+      ],
+      "element": "Water",
+      "planet": "Moon",
+      "moonPhase": "Full Moon",
+      "swatch": "#9EA6AA",
+      "use": "Symbolic lunar color for quiet reflection, neutral perspective, and Full Moon journaling.",
+      "jarPairing": "Pair with mugwort, lemon balm, and coarse sea salt.",
+      "handlingNote": "Trim wick cleanly and place on a non-flammable brass or ceramic dish.",
+      "substituteIds": [
+        "white-candle",
+        "blue-candle"
+      ],
+      "paperAlternative": "Set a clean silver coin beside your bedside journal on the Full Moon."
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "category": "Mineral",
+      "identity": "Pink quartz (SiO2 · Mohs 7)",
+      "intentions": [
+        "Hearth & Love",
+        "Rest & Dreams"
+      ],
+      "element": "Water & Earth",
+      "planet": "Venus",
+      "moonPhase": "Waxing",
+      "swatch": "#D8A6AF",
+      "use": "Symbolic mineral for domestic warmth, tenderness, and compassionate self-reflection.",
+      "jarPairing": "Rest beside dried rose petals and chamomile in a hearth vessel.",
+      "handlingNote": "Durable mineral (Mohs 7); prolonged direct sunlight can gradually pale its pink tone.",
+      "substituteIds": [
+        "clear-quartz",
+        "pink-candle"
+      ],
+      "paperAlternative": "Keep a smooth pale river pebble on your desk as a kindness reminder."
+    },
+    {
+      "id": "obsidian",
+      "name": "Black Obsidian",
+      "category": "Mineral",
+      "identity": "Natural volcanic glass (Mohs 5-5.5)",
+      "intentions": [
+        "Protection",
+        "Release",
+        "Clarity"
+      ],
+      "element": "Fire & Earth",
+      "planet": "Saturn",
+      "moonPhase": "Waning",
+      "swatch": "#17181B",
+      "use": "Symbolic reflection stone for honest journaling, boundary setting, and closing finished cycles.",
+      "jarPairing": "Rest beside a black-salt jar or closed reflection journal.",
+      "handlingNote": "Volcanic glass can chip into sharp edges if dropped; handle tumbled pieces carefully.",
+      "substituteIds": [
+        "black-tourmaline",
+        "black-candle"
+      ],
+      "paperAlternative": "Close every reflection entry by drawing a solid horizontal rule beneath the final line."
+    },
+    {
+      "id": "selenite",
+      "name": "Selenite (Satin Spar)",
+      "category": "Mineral",
+      "identity": "Gypsum crystal (CaSO4·2H2O · Mohs 2)",
+      "intentions": [
+        "Clarity",
+        "Release",
+        "Rest & Dreams"
+      ],
+      "element": "Air",
+      "planet": "Moon",
+      "moonPhase": "Full Moon",
+      "swatch": "#E7ECEA",
+      "use": "Pale luminous mineral often laid across a closed Book of Shadows or desk tray.",
+      "jarPairing": "Lay beside a dry sealed jar — never place inside damp vessels.",
+      "handlingNote": "Water-sensitive and very soft (Mohs 2): gypsum dissolves in water and scratches easily; wipe dry only.",
+      "substituteIds": [
+        "clear-quartz",
+        "white-candle"
+      ],
+      "paperAlternative": "Wipe your desk cleanly with a dry linen cloth before opening your grimoire."
+    }
+  ]
+}

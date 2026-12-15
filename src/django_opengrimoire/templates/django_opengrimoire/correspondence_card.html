@@ -1,0 +1,23 @@
+{% if entry %}
+<article class="og-correspondence-card" data-correspondence-id="{{ entry.id }}">
+  <header class="og-correspondence-header">
+    <h4>{{ entry.name }}</h4>
+    <span class="og-correspondence-category">{{ entry.category }}</span>
+  </header>
+  <p class="og-correspondence-identity">{{ entry.identity }}</p>
+  <dl class="og-correspondence-meta">
+    <dt>Intentions</dt>
+    <dd>{{ entry.intentions|join:", " }}</dd>
+    <dt>Element</dt>
+    <dd>{{ entry.element }}</dd>
+    <dt>Planet</dt>
+    <dd>{{ entry.planet }}</dd>
+    <dt>Moon Phase</dt>
+    <dd>{{ entry.moonPhase }}</dd>
+  </dl>
+  <p class="og-correspondence-use">{{ entry.use }}</p>
+  <p class="og-correspondence-handling">{{ entry.handlingNote }}</p>
+</article>
+{% else %}
+<div class="og-correspondence-missing" role="status">No folklore correspondence entry found for "{{ requested_id }}".</div>
+{% endif %}
